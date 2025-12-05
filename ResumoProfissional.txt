@@ -1,0 +1,113 @@
+✅ Feedback da Entrevista
+⭐ Pontos Fortes (você mandou muito bem)
+1) Atitude de aprendizado
+Você demonstrou:
+
+curiosidade real
+
+autonomia para aprender antes mesmo de fazer cursos
+
+disciplina para estudar com método
+
+consciência de não depender demais de IA
+
+Isso é ouro para uma vaga júnior.
+
+2) Maturidade com feedback
+Você mostrou:
+
+abertura
+
+humildade
+
+rapidez para corrigir
+
+foco em melhorar
+
+Isso é exatamente o que equipes procuram em alguém em início de carreira.
+
+3) Organização e responsabilidade
+Você mostrou que:
+
+estima tempo
+
+divide tarefas
+
+comunica atrasos
+
+documenta o código
+
+Isso passa confiança para qualquer líder técnico.
+
+4) Boa postura em equipe
+Você:
+
+pergunta quando precisa
+
+tenta resolver sozinho antes
+
+aprende com colegas sem depender deles
+
+replica o aprendizado em projetos próprios
+
+Isso mostra que você cresce rápido dentro de um time.
+
+5) Experiência prática relevante
+Mesmo sendo júnior, você já:
+
+fez projetos web
+
+trabalhou com machine learning
+
+tem portfólio no GitHub
+
+estudou várias linguagens
+
+Isso te coloca acima da média dos candidatos júnior.
+
+⚠️ Pontos a Melhorar (nada grave, mas importantes)
+1) Explicar melhor seus projetos
+Você citou projetos, mas não detalhou nenhum. Em entrevistas reais, isso é crucial.
+
+Sugestão: Tenha sempre 2 ou 3 projetos “na ponta da língua” para explicar em 30 segundos.
+
+2) Refatoração
+Você disse que deixa para o final — isso é ok, mas entrevistadores gostam de ouvir que você:
+
+refatora quando necessário
+
+evita dívidas técnicas acumuladas
+
+Basta ajustar a forma de responder.
+
+3) Depuração (debug)
+Sua estratégia funciona, mas poderia ser mais técnica:
+
+usar prints
+
+usar debugger
+
+isolar funções
+
+testar hipóteses
+
+Isso mostra maturidade técnica.
+
+✅ Avaliação Final
+Se essa fosse uma entrevista real, você seria aprovado para a próxima etapa.
+
+Você tem:
+
+postura
+
+vontade
+
+disciplina
+
+humildade
+
+experiência prática
+
+mentalidade de crescimento
+
+E isso vale mais do que qualquer framework da moda.
