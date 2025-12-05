@@ -1,0 +1,24 @@
+✅ Resumo Analítico da Vaga
+Título e Propósito
+A vaga é para Programador Júnior, com foco em apoiar o desenvolvimento de soluções de software, aprender práticas da equipe e evoluir tecnicamente enquanto contribui para tarefas de baixa a média complexidade.
+
+Senioridade
+A posição é júnior, pois o objetivo é receber alguém em início de carreira, que ainda está construindo experiência prática e que poderá crescer com orientação da equipe.
+
+Stack Tecnológica
+As tecnologias essenciais são:
+
+Python
+
+Java
+
+C#
+
+Isso indica um ambiente versátil, que provavelmente exige capacidade de adaptação a diferentes linguagens e projetos.
+
+Soft Skills Valorizadas
+Os comportamentos mais importantes são:
+
+Vontade de aprender, essencial para alguém em início de carreira.
+
+Dedicação, garantindo evolução contínua e entrega consistente.
